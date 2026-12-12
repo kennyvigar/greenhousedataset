@@ -149585,3 +149585,13 @@
 {"timestamp": "2026-12-12T04:27:22.256683+00:00", "temp_c": 7.0, "temp_f": 44.6, "humidity": 44.9, "outdoor_temp_c": -5.0, "outdoor_humidity": 59, "samples": 6}
 {"timestamp": "2026-12-12T04:28:22.371999+00:00", "temp_c": 7.1, "temp_f": 44.7, "humidity": 44.9, "outdoor_temp_c": -5.0, "outdoor_humidity": 59, "samples": 6}
 {"timestamp": "2026-12-12T04:29:22.487016+00:00", "temp_c": 7.0, "temp_f": 44.7, "humidity": 44.8, "outdoor_temp_c": -5.0, "outdoor_humidity": 59, "samples": 6}
+{"timestamp": "2026-12-12T04:30:22.602957+00:00", "temp_c": 7.1, "temp_f": 44.9, "humidity": 44.6, "outdoor_temp_c": -5.0, "outdoor_humidity": 59, "samples": 6}
+{"timestamp": "2026-12-12T04:31:22.724458+00:00", "temp_c": 7.1, "temp_f": 44.8, "humidity": 44.7, "outdoor_temp_c": -5.0, "outdoor_humidity": 59, "samples": 6}
+{"timestamp": "2026-12-12T04:32:22.840938+00:00", "temp_c": 7.0, "temp_f": 44.6, "humidity": 44.8, "outdoor_temp_c": -5.0, "outdoor_humidity": 59, "samples": 6}
+{"timestamp": "2026-12-12T04:33:22.957527+00:00", "temp_c": 7.0, "temp_f": 44.6, "humidity": 44.9, "outdoor_temp_c": -5.0, "outdoor_humidity": 59, "samples": 6}
+{"timestamp": "2026-12-12T04:34:23.073281+00:00", "temp_c": 7.0, "temp_f": 44.5, "humidity": 45.0, "outdoor_temp_c": -5.0, "outdoor_humidity": 59, "samples": 6}
+{"timestamp": "2026-12-12T04:35:23.190282+00:00", "temp_c": 7.0, "temp_f": 44.6, "humidity": 44.9, "outdoor_temp_c": -5.0, "outdoor_humidity": 59, "samples": 6}
+{"timestamp": "2026-12-12T04:36:23.307498+00:00", "temp_c": 7.0, "temp_f": 44.5, "humidity": 44.8, "outdoor_temp_c": -5.0, "outdoor_humidity": 59, "samples": 6}
+{"timestamp": "2026-12-12T04:37:23.427315+00:00", "temp_c": 6.9, "temp_f": 44.5, "humidity": 44.9, "outdoor_temp_c": -4.7, "outdoor_humidity": 59, "samples": 6}
+{"timestamp": "2026-12-12T04:38:23.542383+00:00", "temp_c": 6.9, "temp_f": 44.4, "humidity": 45.0, "outdoor_temp_c": -4.7, "outdoor_humidity": 59, "samples": 6}
+{"timestamp": "2026-12-12T04:39:23.658698+00:00", "temp_c": 6.9, "temp_f": 44.4, "humidity": 44.9, "outdoor_temp_c": -4.7, "outdoor_humidity": 59, "samples": 6}
