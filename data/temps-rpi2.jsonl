@@ -59178,3 +59178,17 @@
 {"timestamp": "2026-12-28T09:13:02.231613+00:00", "temp_c": 18.1, "temp_f": 64.6, "humidity": 42.7, "outdoor_temp_c": -4.8, "outdoor_humidity": 52, "samples": 6}
 {"timestamp": "2026-12-28T09:14:02.368433+00:00", "temp_c": 18.1, "temp_f": 64.6, "humidity": 42.7, "outdoor_temp_c": -4.8, "outdoor_humidity": 52, "samples": 6}
 {"timestamp": "2026-12-28T09:15:02.497646+00:00", "temp_c": 18.1, "temp_f": 64.6, "humidity": 42.8, "outdoor_temp_c": -4.8, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:16:02.626276+00:00", "temp_c": 18.1, "temp_f": 64.6, "humidity": 42.7, "outdoor_temp_c": -4.8, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:17:02.751335+00:00", "temp_c": 18.1, "temp_f": 64.6, "humidity": 42.7, "outdoor_temp_c": -4.6, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:18:02.873988+00:00", "temp_c": 18.1, "temp_f": 64.6, "humidity": 42.7, "outdoor_temp_c": -4.6, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:19:03.002161+00:00", "temp_c": 18.1, "temp_f": 64.5, "humidity": 42.8, "outdoor_temp_c": -4.6, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:20:03.120238+00:00", "temp_c": 18.1, "temp_f": 64.5, "humidity": 42.8, "outdoor_temp_c": -4.6, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:21:03.240590+00:00", "temp_c": 18.1, "temp_f": 64.5, "humidity": 42.8, "outdoor_temp_c": -4.6, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:22:03.362968+00:00", "temp_c": 18.0, "temp_f": 64.4, "humidity": 42.8, "outdoor_temp_c": -4.6, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:23:03.481360+00:00", "temp_c": 18.0, "temp_f": 64.4, "humidity": 42.8, "outdoor_temp_c": -4.6, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:24:03.600660+00:00", "temp_c": 18.0, "temp_f": 64.4, "humidity": 42.7, "outdoor_temp_c": -4.6, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:25:03.733524+00:00", "temp_c": 18.0, "temp_f": 64.4, "humidity": 42.8, "outdoor_temp_c": -4.6, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:26:03.856129+00:00", "temp_c": 18.0, "temp_f": 64.4, "humidity": 42.7, "outdoor_temp_c": -4.6, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:27:03.983851+00:00", "temp_c": 18.0, "temp_f": 64.4, "humidity": 42.6, "outdoor_temp_c": -4.6, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:28:04.109030+00:00", "temp_c": 18.0, "temp_f": 64.3, "humidity": 42.8, "outdoor_temp_c": -4.6, "outdoor_humidity": 52, "samples": 6}
+{"timestamp": "2026-12-28T09:29:04.229962+00:00", "temp_c": 17.9, "temp_f": 64.3, "humidity": 42.7, "outdoor_temp_c": -4.6, "outdoor_humidity": 52, "samples": 6}
